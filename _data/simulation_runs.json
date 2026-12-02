@@ -1,5 +1,5 @@
 {
- "collected_on": "2026-12-01",
+ "collected_on": "2026-12-02",
  "sources": [
   "fdtd",
   "mode_solver",
@@ -7,10 +7,10 @@
   "cluster_fem"
  ],
  "first_month": "2025-07",
- "total": 14444,
- "total_display": "14,444",
+ "total": 14450,
+ "total_display": "14,450",
  "totals": {
-  "fdtd": 11494,
+  "fdtd": 11500,
   "mode_solver": 1966,
   "cluster_dft": 812,
   "cluster_fem": 172
@@ -1107,6 +1107,12 @@
    2,
    0,
    45,
+   0
+  ],
+  "2026-12-02": [
+   6,
+   0,
+   0,
    0
   ]
  },
