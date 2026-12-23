@@ -2,7 +2,7 @@
 <title>Simulation runs, 2026</title>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
 <text x="0" y="13" font-size="13" font-weight="600" fill="#8b929c">Simulation runs</text>
-<text x="416" y="13" font-size="11" fill="#8b929c" text-anchor="end">13,495 runs in 2026</text>
+<text x="416" y="13" font-size="11" fill="#8b929c" text-anchor="end">12,425 runs in 2026</text>
 <text x="0.0" y="30" font-size="10" fill="#8b929c">Mar</text>
 <text x="38.6" y="30" font-size="10" fill="#8b929c">Apr</text>
 <text x="77.2" y="30" font-size="10" fill="#8b929c">May</text>
@@ -49,7 +49,7 @@
 <rect x="38.60" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-04-03: 96 runs</title></rect>
 <rect x="38.60" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-04-04: 1,519 runs</title></rect>
 <rect x="48.26" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-04-05: 0 runs</title></rect>
-<rect x="48.26" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-04-06: 29 runs</title></rect>
+<rect x="48.26" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-04-06: 29 runs</title></rect>
 <rect x="48.26" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-04-07: 34 runs</title></rect>
 <rect x="48.26" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-04-08: 18 runs</title></rect>
 <rect x="48.26" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-04-09: 43 runs</title></rect>
@@ -64,7 +64,7 @@
 <rect x="57.91" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-04-18: 0 runs</title></rect>
 <rect x="67.56" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-04-19: 0 runs</title></rect>
 <rect x="67.56" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-04-20: 57 runs</title></rect>
-<rect x="67.56" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-04-21: 77 runs</title></rect>
+<rect x="67.56" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-04-21: 77 runs</title></rect>
 <rect x="67.56" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-04-22: 70 runs</title></rect>
 <rect x="67.56" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-04-23: 484 runs</title></rect>
 <rect x="67.56" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-04-24: 488 runs</title></rect>
@@ -126,7 +126,7 @@
 <rect x="144.77" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-06-19: 0 runs</title></rect>
 <rect x="144.77" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-06-20: 0 runs</title></rect>
 <rect x="154.42" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-06-21: 0 runs</title></rect>
-<rect x="154.42" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-06-22: 29 runs</title></rect>
+<rect x="154.42" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-06-22: 29 runs</title></rect>
 <rect x="154.42" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-06-23: 3 runs</title></rect>
 <rect x="154.42" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-06-24: 6 runs</title></rect>
 <rect x="154.42" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-06-25: 0 runs</title></rect>
@@ -189,62 +189,62 @@
 <rect x="231.63" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-08-21: 0 runs</title></rect>
 <rect x="231.63" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-08-22: 0 runs</title></rect>
 <rect x="241.28" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-08-23: 0 runs</title></rect>
-<rect x="241.28" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-08-24: 2 runs</title></rect>
-<rect x="241.28" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-08-25: 2 runs</title></rect>
+<rect x="241.28" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-08-24: 0 runs</title></rect>
+<rect x="241.28" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-08-25: 0 runs</title></rect>
 <rect x="241.28" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-08-26: 0 runs</title></rect>
-<rect x="241.28" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-08-27: 3 runs</title></rect>
-<rect x="241.28" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-08-28: 10 runs</title></rect>
-<rect x="241.28" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-08-29: 23 runs</title></rect>
-<rect x="250.93" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-08-30: 35 runs</title></rect>
-<rect x="250.93" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-08-31: 101 runs</title></rect>
+<rect x="241.28" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-08-27: 2 runs</title></rect>
+<rect x="241.28" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-08-28: 1 runs</title></rect>
+<rect x="241.28" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-08-29: 2 runs</title></rect>
+<rect x="250.93" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-08-30: 32 runs</title></rect>
+<rect x="250.93" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-08-31: 88 runs</title></rect>
 <rect x="250.93" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-09-01: 79 runs</title></rect>
-<rect x="250.93" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-09-02: 56 runs</title></rect>
-<rect x="250.93" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-03: 22 runs</title></rect>
-<rect x="250.93" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-09-04: 41 runs</title></rect>
-<rect x="250.93" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-05: 20 runs</title></rect>
+<rect x="250.93" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-09-02: 54 runs</title></rect>
+<rect x="250.93" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-03: 0 runs</title></rect>
+<rect x="250.93" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-04: 14 runs</title></rect>
+<rect x="250.93" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-05: 18 runs</title></rect>
 <rect x="260.58" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-06: 0 runs</title></rect>
 <rect x="260.58" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-07: 12 runs</title></rect>
 <rect x="260.58" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-08: 15 runs</title></rect>
 <rect x="260.58" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-09: 0 runs</title></rect>
 <rect x="260.58" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-10: 0 runs</title></rect>
 <rect x="260.58" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-11: 0 runs</title></rect>
-<rect x="260.58" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-09-12: 2 runs</title></rect>
+<rect x="260.58" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-12: 0 runs</title></rect>
 <rect x="270.23" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-13: 0 runs</title></rect>
 <rect x="270.23" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-14: 0 runs</title></rect>
-<rect x="270.23" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-15: 13 runs</title></rect>
-<rect x="270.23" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-09-16: 3 runs</title></rect>
-<rect x="270.23" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-09-17: 3 runs</title></rect>
-<rect x="270.23" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-09-18: 4 runs</title></rect>
-<rect x="270.23" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-19: 9 runs</title></rect>
-<rect x="279.88" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-09-20: 6 runs</title></rect>
-<rect x="279.88" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-09-21: 40 runs</title></rect>
-<rect x="279.88" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-09-22: 63 runs</title></rect>
-<rect x="279.88" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-23: 23 runs</title></rect>
+<rect x="270.23" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-09-15: 1 runs</title></rect>
+<rect x="270.23" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-16: 0 runs</title></rect>
+<rect x="270.23" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-17: 0 runs</title></rect>
+<rect x="270.23" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-18: 0 runs</title></rect>
+<rect x="270.23" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-19: 0 runs</title></rect>
+<rect x="279.88" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-09-20: 2 runs</title></rect>
+<rect x="279.88" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-09-21: 2 runs</title></rect>
+<rect x="279.88" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-09-22: 42 runs</title></rect>
+<rect x="279.88" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-23: 20 runs</title></rect>
 <rect x="279.88" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-24: 0 runs</title></rect>
-<rect x="279.88" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-09-25: 41 runs</title></rect>
-<rect x="279.88" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-09-26: 34 runs</title></rect>
+<rect x="279.88" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-25: 0 runs</title></rect>
+<rect x="279.88" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-26: 18 runs</title></rect>
 <rect x="289.53" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-27: 0 runs</title></rect>
-<rect x="289.53" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-09-28: 142 runs</title></rect>
-<rect x="289.53" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-29: 19 runs</title></rect>
-<rect x="289.53" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-30: 28 runs</title></rect>
-<rect x="289.53" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-01: 55 runs</title></rect>
-<rect x="289.53" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-02: 39 runs</title></rect>
-<rect x="289.53" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-03: 39 runs</title></rect>
-<rect x="299.19" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-04: 64 runs</title></rect>
-<rect x="299.19" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-10-05: 19 runs</title></rect>
+<rect x="289.53" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-09-28: 20 runs</title></rect>
+<rect x="289.53" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-29: 0 runs</title></rect>
+<rect x="289.53" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-09-30: 0 runs</title></rect>
+<rect x="289.53" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-10-01: 20 runs</title></rect>
+<rect x="289.53" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-10-02: 0 runs</title></rect>
+<rect x="289.53" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-03: 36 runs</title></rect>
+<rect x="299.19" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-04: 56 runs</title></rect>
+<rect x="299.19" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-10-05: 14 runs</title></rect>
 <rect x="299.19" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-10-06: 110 runs</title></rect>
-<rect x="299.19" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-10-07: 281 runs</title></rect>
-<rect x="299.19" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-10-08: 74 runs</title></rect>
-<rect x="299.19" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-10-09: 9 runs</title></rect>
-<rect x="299.19" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-10: 33 runs</title></rect>
-<rect x="308.84" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-10-11: 3 runs</title></rect>
+<rect x="299.19" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-10-07: 251 runs</title></rect>
+<rect x="299.19" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-08: 56 runs</title></rect>
+<rect x="299.19" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-10-09: 0 runs</title></rect>
+<rect x="299.19" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-10-10: 0 runs</title></rect>
+<rect x="308.84" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-10-11: 0 runs</title></rect>
 <rect x="308.84" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-10-12: 0 runs</title></rect>
 <rect x="308.84" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-10-13: 0 runs</title></rect>
-<rect x="308.84" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-10-14: 2 runs</title></rect>
+<rect x="308.84" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-10-14: 0 runs</title></rect>
 <rect x="308.84" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-10-15: 0 runs</title></rect>
-<rect x="308.84" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#5598e7"><title>2026-10-16: 17 runs</title></rect>
-<rect x="308.84" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-10-17: 6 runs</title></rect>
-<rect x="318.49" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-18: 71 runs</title></rect>
+<rect x="308.84" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-10-16: 2 runs</title></rect>
+<rect x="308.84" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-10-17: 0 runs</title></rect>
+<rect x="318.49" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-18: 60 runs</title></rect>
 <rect x="318.49" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-10-19: 5 runs</title></rect>
 <rect x="318.49" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-20: 49 runs</title></rect>
 <rect x="318.49" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-10-21: 32 runs</title></rect>
@@ -263,10 +263,10 @@
 <rect x="337.79" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-03: 0 runs</title></rect>
 <rect x="337.79" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-04: 0 runs</title></rect>
 <rect x="337.79" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-05: 0 runs</title></rect>
-<rect x="337.79" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-11-06: 87 runs</title></rect>
+<rect x="337.79" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-06: 0 runs</title></rect>
 <rect x="337.79" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-07: 0 runs</title></rect>
-<rect x="347.44" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-11-08: 49 runs</title></rect>
-<rect x="347.44" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-11-09: 4 runs</title></rect>
+<rect x="347.44" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-08: 0 runs</title></rect>
+<rect x="347.44" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-09: 0 runs</title></rect>
 <rect x="347.44" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-11-10: 54 runs</title></rect>
 <rect x="347.44" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-11: 0 runs</title></rect>
 <rect x="347.44" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-11-12: 40 runs</title></rect>
@@ -281,11 +281,11 @@
 <rect x="357.09" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-11-21: 270 runs</title></rect>
 <rect x="366.74" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-22: 0 runs</title></rect>
 <rect x="366.74" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-23: 0 runs</title></rect>
-<rect x="366.74" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-11-24: 51 runs</title></rect>
-<rect x="366.74" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-11-25: 197 runs</title></rect>
-<rect x="366.74" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-11-26: 99 runs</title></rect>
-<rect x="366.74" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-11-27: 71 runs</title></rect>
-<rect x="366.74" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#256abf"><title>2026-11-28: 47 runs</title></rect>
+<rect x="366.74" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-24: 0 runs</title></rect>
+<rect x="366.74" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-11-25: 171 runs</title></rect>
+<rect x="366.74" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-11-26: 94 runs</title></rect>
+<rect x="366.74" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-27: 0 runs</title></rect>
+<rect x="366.74" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-11-28: 2 runs</title></rect>
 <rect x="376.40" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-29: 0 runs</title></rect>
 <rect x="376.40" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-11-30: 0 runs</title></rect>
 <rect x="376.40" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-12-01: 0 runs</title></rect>
@@ -297,7 +297,7 @@
 <rect x="386.05" y="45.65" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-12-07: 0 runs</title></rect>
 <rect x="386.05" y="55.30" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-12-08: 0 runs</title></rect>
 <rect x="386.05" y="64.95" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-12-09: 0 runs</title></rect>
-<rect x="386.05" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#184f95"><title>2026-12-10: 92 runs</title></rect>
+<rect x="386.05" y="74.60" width="7.91" height="7.91" rx="1.58" fill="#9ec5f4"><title>2026-12-10: 6 runs</title></rect>
 <rect x="386.05" y="84.26" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-12-11: 0 runs</title></rect>
 <rect x="386.05" y="93.91" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-12-12: 0 runs</title></rect>
 <rect x="395.70" y="36.00" width="7.91" height="7.91" rx="1.58" fill="#8b929c" opacity="0.2"><title>2026-12-13: 0 runs</title></rect>
