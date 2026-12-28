@@ -7,10 +7,10 @@
   "cluster_fem"
  ],
  "first_month": "2025-07",
- "total": 14612,
- "total_display": "14,612",
+ "total": 14616,
+ "total_display": "14,616",
  "totals": {
-  "fdtd": 11576,
+  "fdtd": 11580,
   "mode_solver": 1966,
   "cluster_dft": 898,
   "cluster_fem": 172
@@ -1147,6 +1147,12 @@
   ],
   "2026-12-24": [
    5,
+   0,
+   0,
+   0
+  ],
+  "2026-12-28": [
+   4,
    0,
    0,
    0
